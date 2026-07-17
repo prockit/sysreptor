@@ -35,3 +35,5 @@ packages/frontend/.nuxt
 
 api/data
 api/src/sysreptor_plugins/
+
+designs/

@@ -14,3 +14,5 @@ dev/.env
 .claude
 .agents
 AGENTS.md
+
+designs/
